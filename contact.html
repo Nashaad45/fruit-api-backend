@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>This is Contact Page</h1>
+    <p>Fill your contact information:</p>
+
+    <form action="/submit" method="POST">
+        
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="number">Phone Number</label>
+        <input type="tel" id="number" name="number" required>
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script src="main.js"></script>
+</body>
+</html>
